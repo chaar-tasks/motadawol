@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<!-- META ============================================= -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="keywords" content="" />
+	<meta name="author" content="" />
+	<meta name="robots" content="" />
+	
+	<!-- DESCRIPTION -->
+	<meta name="description" content="EduChamp : Education HTML Template" />
+	
+	<!-- OG -->
+	<meta property="og:title" content="EduChamp : Education HTML Template" />
+	<meta property="og:description" content="EduChamp : Education HTML Template" />
+	<meta property="og:image" content="" />
+	<meta name="format-detection" content="telephone=no">
+	
+	<!-- FAVICONS ICON ============================================= -->
+	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+	
+	<!-- PAGE TITLE HERE ============================================= -->
+	<title> </title>
+	
+	<!-- MOBILE SPECIFIC ============================================= -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<!--[if lt IE 9]>
+	<script src="assets/js/html5shiv.min.js"></script>
+	<script src="assets/js/respond.min.js"></script>
+	<![endif]-->
+	
+	<!-- All PLUGINS CSS ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/assets.css">
+	
+	<!-- TYPOGRAPHY ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/typography.css">
+	
+	<!-- SHORTCODES ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/shortcodes/shortcodes.css">
+	
+	<!-- STYLESHEETS ============================================= -->
+	<link rel="stylesheet" type="text/css" href="assets/css/style.css">
+	<link class="skin" rel="stylesheet" type="text/css" href="assets/css/color/color-1.css">
+	
+	
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+	<style>
+		/* Modern Color Palette */
+		:root {
+			--primary: #4361ee;
+			--secondary: #3f37c9;
+			--success: #4cc9f0;
+			--danger: #f72585;
+			--warning: #f8961e;
+			--info: #4cc9f0;
+			--light: #f8f9fa;
+			--dark: #343a40;
+			--muted: #6c757d;
+		}
+		
+	
+		
+		/* Filter Navigation */
+		.filter-container {
+			background: white;
+			border-radius: 10px;
+			padding: 20px;
+			box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+		}
+		
+		.filter-btn {
+			display: flex;
+			align-items: center;
+			background: #f8f9fa;
+			border: none;
+			padding: 8px 16px;
+			border-radius: 30px;
+			color: var(--dark);
+			font-weight: 500;
+			transition: all 0.3s ease;
+		}
+		
+		.filter-btn.active {
+			background: var(--primary);
+			color: white;
+		}
+		
+		.filter-icon {
+			margin-right: 8px;
+		}
+		
+		.filter-count {
+			display: inline-block;
+			background: rgba(0,0,0,0.1);
+			color: inherit;
+			border-radius: 20px;
+			min-width: 20px;
+			text-align: center;
+			margin-left: 8px;
+			font-size: 0.75rem;
+			padding: 2px 6px;
+		}
+		
+		.filter-btn.active .filter-count {
+			background: rgba(255,255,255,0.2);
+		}
+		
+		/* Search Input */
+		.search-container {
+			position: relative;
+			width: 250px;
+		}
+		
+		.search-input {
+			width: 100%;
+			padding: 8px 35px 8px 15px;
+			border-radius: 20px;
+			border: 1px solid #e9ecef;
+			background: #f8f9fa;
+		}
+		
+		.search-btn {
+			position: absolute;
+			right: 5px;
+			top: 50%;
+			transform: translateY(-50%);
+			background: none;
+			border: none;
+			color: var(--muted);
+		}
+		
+		/* View Toggle */
+		.view-toggle {
+			display: flex;
+			margin-left: 10px;
+		}
+		
+		.view-btn {
+			background: #f8f9fa;
+			border: 1px solid #e9ecef;
+			color: var(--muted);
+			width: 36px;
+			height: 36px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+		
+		.view-btn:first-child {
+			border-radius: 5px 0 0 5px;
+		}
+		
+		.view-btn:last-child {
+			border-radius: 0 5px 5px 0;
+		}
+		
+		.view-btn.active {
+			background: var(--primary);
+			color: white;
+			border-color: var(--primary);
+		}
+		
+		/* Resource Cards */
+		.resource-card {
+			position: relative;
+			background: white;
+			border-radius: 10px;
+			overflow: hidden;
+			box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+			transition: all 0.3s ease;
+			height: 100%;
+		}
+		
+		.resource-card:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+		}
+		
+		.resource-ribbon {
+			position: absolute;
+			top: 20px;
+			left: -35px;
+			transform: rotate(-45deg);
+			background: var(--primary);
+			color: white;
+			padding: 5px 40px;
+			font-size: 0.75rem;
+			font-weight: 600;
+			text-transform: uppercase;
+			z-index: 2;
+		}
+		
+		.resource-ribbon.video {
+			background: var(--danger);
+		}
+		
+		.resource-ribbon.assignment {
+			background: var(--warning);
+		}
+		
+		.resource-ribbon.quiz {
+			background: var(--info);
+		}
+		
+		.resource-preview {
+			position: relative;
+		}
+		
+		.resource-thumbnail {
+			width: 100%;
+			height: 200px;
+			object-fit: cover;
+		}
+		
+		.resource-overlay {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba(0,0,0,0.2);
+			display: flex;
+			align-items: flex-end;
+			justify-content: flex-start;
+			padding: 15px;
+			transition: all 0.3s ease;
+		}
+
+		.resource-preview:hover .resource-overlay,
+		.resource-preview:hover .video-overlay {
+			background: rgba(0,0,0,0.4);
+		}
+
+
+		
+		.resource-content {
+			padding: 20px;
+		}
+		
+		.resource-meta {
+			display: flex;
+			justify-content: space-between;
+			margin-bottom: 15px;
+			font-size: 0.85rem;
+		}
+		
+		.resource-type {
+			font-weight: 600;
+		}
+		
+		.resource-type.video {
+			color: var(--danger);
+		}
+		
+		.resource-type.assignment {
+			color: var(--warning);
+		}
+		
+		.resource-type.quiz {
+			color: var(--info);
+		}
+		
+		.resource-date {
+			color: var(--muted);
+		}
+		
+		.resource-title {
+			font-size: 1.25rem;
+			font-weight: 600;
+			line-height: 1.4;
+			margin-bottom: 12px;
+		}
+		
+		.resource-title a {
+			color: var(--dark);
+			text-decoration: none;
+			transition: all 0.3s ease;
+		}
+		
+		.resource-title a:hover {
+			color: var(--primary);
+		}
+		
+		.resource-excerpt {
+			font-size: 0.9rem;
+			color: var(--muted);
+			margin-bottom: 15px;
+			line-height: 1.6;
+		}
+		
+		.resource-details {
+			display: flex;
+			justify-content: space-between;
+			margin-bottom: 15px;
+		}
+		
+		.resource-stat {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			font-size: 0.85rem;
+		}
+		
+		.resource-stat i {
+			font-size: 1rem;
+			color: var(--primary);
+			margin-bottom: 5px;
+		}
+		
+		.resource-progress {
+			margin: 15px 0;
+		}
+		
+	
+	
+		
+		.progress {
+			height: 6px;
+			border-radius: 10px;
+			background: #e9ecef;
+		}
+		
+		.resource-actions {
+			display: flex;
+			justify-content: space-between;
+			margin-top: 20px;
+		}
+		
+		
+		
+		/* Info Tags */
+		.resource-info {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px;
+		}
+		
+		.info-tag {
+			font-size: 0.75rem;
+			color: var(--muted);
+			background: #f8f9fa;
+			padding: 4px 10px;
+			border-radius: 20px;
+			display: flex;
+			align-items: center;
+		}
+		
+		.info-tag i {
+			margin-right: 5px;
+			font-size: 0.7rem;
+		}
+	/* Responsive Adjustments */
+		@media (max-width: 992px) {
+			.search-container {
+				width: 100%;
+			}
+		}
+		
+		@media (max-width: 576px) {
+			.resource-details {
+				flex-wrap: wrap;
+			}
+			
+			.resource-stat {
+				flex: 0 0 50%;
+				margin-bottom: 10px;
+			}
+		}
+		@media (max-width: 576px) {
+    .resource-stat {
+        flex: 0 0 28%;
+        margin-bottom: 10px;
+    }
+}
+.filter-icon {
+    margin-right: 5px;
+    padding: 0px 8px;
+}
+.filter-count {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.1);
+    color: inherit;
+    border-radius: 20px;
+    min-width: 20px;
+    text-align: center;
+    margin-left: 8px;
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    margin: 0px 11px;
+}
+
+.resource-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+}
+
+.btn-deeptech {
+  position: relative;
+  padding: 0.75rem 1.5rem;
+  color: #fff;
+  background: linear-gradient(45deg, #000428, #004e92);
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  letter-spacing: 1px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 15px rgba(0, 78, 146, 0.5);
+}
+
+/* Glowing border effect */
+.btn-deeptech::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, 
+    #00ff00, #00ffff, #0066ff, #00ff00, #00ffff, #0066ff);
+  background-size: 400% 400%;
+  z-index: -1;
+  animation: glowingBorder 3s ease infinite;
+  border-radius: 6px;
+}
+
+/* Cyber lines effect */
+.btn-deeptech::after {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(0, 255, 255, 0.1) 10px,
+    rgba(0, 255, 255, 0.1) 20px
+  );
+  top: -50%;
+  left: -50%;
+  animation: cyberMove 20s linear infinite;
+}
+
+.btn-deeptech:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 78, 146, 0.8);
+}
+
+.btn-deeptech:hover::before {
+  animation: glowingBorder 1.5s ease infinite;
+}
+
+/* Digital noise overlay */
+.btn-deeptech .noise {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.1;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* Text and icon container */
+.btn-deeptech span {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-deeptech i {
+  margin-left: 0.5rem;
+  position: relative;
+  z-index: 2;
+  animation: pulseIcon 2s infinite;
+}
+
+/* Animations */
+@keyframes glowingBorder {
+  0% {
+    background-position: 0 0;
+  }
+  50% {
+    background-position: 400% 0;
+  }
+  100% {
+    background-position: 0 0;
+  }
+}
+
+@keyframes cyberMove {
+  0% {
+    transform: translateX(-50%) translateY(-50%) rotate(0deg);
+  }
+  100% {
+    transform: translateX(-50%) translateY(-50%) rotate(360deg);
+  }
+}
+
+@keyframes pulseIcon {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Glitch effect on hover */
+.btn-deeptech:hover span {
+  animation: glitch 0.3s cubic-bezier(.25, .46, .45, .94) both infinite;
+}
+
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-2px, 2px);
+  }
+  40% {
+    transform: translate(-2px, -2px);
+  }
+  60% {
+    transform: translate(2px, 2px);
+  }
+  80% {
+    transform: translate(2px, -2px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+/* RTL specific adjustments */
+[dir="rtl"] .btn-deeptech i {
+  margin-right: 0.5rem;
+  margin-left: 0;
+}
+	</style>
+	  </head>
+<body id="bg">
+<div class="page-wraper">
+	<div id="loading-icon-bx"></div>
+    <!-- Header Top ==== -->
+    <header class="header rs-nav">
+		<div class="top-bar">
+			<div class="container">
+				<div class="row d-flex justify-content-between">
+					<div class="topbar-right">
+						<ul>
+							<li><a href="ar-video.html">Arabic</a></li>
+							<li><a href="video.html">English</a></li>
+						</ul>						
+					</div>
+					<div class="topbar-left">
+						<ul>
+							<li><a href="login.html">Login</a></li>
+							<li><a href="register.html">Register</a></li>
+						</ul>						
+					</div>
+				
+				</div>
+			</div>
+		</div>
+		<div class="sticky-header navbar-expand-lg" >
+            <div class="menu-bar clearfix" >
+                <div class="container clearfix" >
+					<!-- Header Logo ==== -->
+					<div class="menu-logo">
+						<a href="home.html"><img src="assets/images/logo.png" alt=""></a>
+					</div>
+					<!-- Mobile Nav Button ==== -->
+                    <button class="navbar-toggler collapsed menuicon justify-content-end" type="button" data-toggle="collapse" data-target="#menuDropdown" aria-controls="menuDropdown" aria-expanded="false" aria-label="Toggle navigation">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+					<!-- Author Nav ==== -->
+                    <div class="secondary-menu">
+                        <div class="secondary-inner">
+                            <ul>
+								<li><a href="cart.html" class="btn-link" style="font-size: 19px;"><i class="fa fa-shopping-cart"></i></a></li>
+										
+							</ul>
+						</div>
+                    </div>
+							
+					<!-- Navigation Menu ==== -->
+					<div class="menu-links navbar-collapse collapse justify-content-start" id="menuDropdown">
+						<div class="menu-logo">
+							<a href="home.html"><img src="assets/images/logo.png" alt=""></a>
+						</div>
+						<ul class="nav navbar-nav">    
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About Us</a></li>
+							<li class="add-mega-menu"><a href="courses.html">Courses</a></li>
+							<li><a href="faq.html">Contact Us</a></li>
+							<li><a href="profile.html">Profile</a></li>
+							<li><a href="event.html">events</a></li>
+							<li><a href="video.html">video</a></li>
+							<li><a href="live.html">live</a></li>
+							<li><a href="articales.html">articales</a></li>
+							<li><a href="quiz.html">Quiz</a></li>
+							<li><a href="assignment.html">Assignment</a></li>
+						</ul>
+						<div class="nav-social-link">
+							<a href=""><i class="fa fa-facebook"></i></a>
+							<a href=""><i class="fa fa-google-plus"></i></a>
+							<a href=""><i class="fa fa-linkedin"></i></a>
+						</div>
+					</div>
+					
+					<!-- Navigation Menu END ==== -->
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header END ==== -->
+    <!-- Inner Content Box ==== -->
+    <div class="page-content bg-white">
+        <!-- Page Heading Box ==== -->
+        <div class="page-banner ovbl-dark" style="background-image:url(assets/images/banner/banner1.jpg);">
+            <div class="container">
+                <div class="page-banner-entry">
+                    <h1 class="text-white">videos</h1>
+				 </div>
+            </div>
+        </div>
+		<div class="breadcrumb-row">
+			<div class="container">
+				<ul class="list-inline">
+					<li><a href="#">Home</a></li>
+					<li>videos</li>
+				</ul>
+			</div>
+		</div>
+		<!-- Page Heading Box END ==== -->
+		<!-- Page Content Box ==== -->
+		<div class="content-block bg-light py-5">
+			<div class="section-area">
+				<div class="container">
+		
+					<!-- Advanced Filter Navigation -->
+					<div class="filter-container mb-5">
+						<div class="row align-items-center">
+							<div class="col-lg-6 mb-3 mb-lg-0">
+								<div class="d-flex flex-wrap filter-buttons">
+									<button class="filter-btn active me-2 mb-2" data-filter="*">
+										<span class="filter-icon"><i class="fa fa-th"></i></span>
+										<span class="filter-text">All Resources</span>
+										<span class="filter-count badge">3</span>
+									</button>
+									<button class="filter-btn me-2 mb-2" data-filter=".videos">
+										<span class="filter-icon"><i class="fa fa-video"></i></span>
+										<span class="filter-text">Videos</span>
+										<span class="filter-count badge">1</span>
+									</button>
+									<button class="filter-btn me-2 mb-2" data-filter=".assignment">
+										<span class="filter-icon"><i class="fa fa-tasks"></i></span>
+										<span class="filter-text">Assignments</span>
+										<span class="filter-count badge">1</span>
+									</button>
+									<button class="filter-btn me-2 mb-2" data-filter=".quizes">
+										<span class="filter-icon"><i class="fa fa-question-circle"></i></span>
+										<span class="filter-text">Quizzes</span>
+										<span class="filter-count badge">1</span>
+									</button>
+								</div>
+							</div>
+							<div class="col-lg-6">
+								<div class="d-flex justify-content-lg-end align-items-center">
+									<div class="search-container me-3">
+										<input type="text" class="search-input" placeholder="Search resources...">
+										<button class="search-btn"><i class="fa fa-search"></i></button>
+									</div>
+									<div class="view-toggle">
+										<button class="view-btn active" data-view="grid"><i class="fa fa-th-large"></i></button>							
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+		
+					<!-- Card Grid with Isotope -->
+					<div class="ttr-blog-grid-4 row" id="masonry">
+						
+						<!-- Enhanced Video Card -->
+						<div class="post action-card col-lg-4 col-md-6 col-sm-12 col-xs-12 mb-4 videos" data-category="videos">
+							<div class="resource-card">
+								<div class="resource-ribbon video">Featured</div>
+								<div class="resource-preview">
+									<div class="video-bx">                    
+										<div style="position:relative;padding-top:56.25%; direction: ltr;">
+											<iframe src="https://iframe.mediadelivery.net/embed/384833/c7f7fb23-5ae3-42bb-94dc-4d2932002108?autoplay=true&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%; direction: rtl;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>
+										</div>    
+									</div>                                
+								</div>
+								<div class="resource-content">
+									<div class="resource-meta">
+										<span class="resource-type video"><i class="fa fa-video"></i> Video Lesson</span>
+										<span class="resource-date">Updated Feb 15, 2025</span>
+									</div>
+									<h3 class="resource-title">
+										<a href="blog-details.html">What Will Education Be Like In The Next 50 Years?</a>
+									</h3>
+									<div class="resource-details">
+										<div class="resource-stat">
+											<i class="fa fa-hourglass-start"></i>
+											<span>15 minutes</span>
+										</div>
+										<div class="resource-stat">
+											<i class="fa fa-eye"></i>
+											<span>5.2K views</span>
+										</div>
+										<div class="resource-stat">
+											<i class="fa fa-star"></i>
+											<span>star</span>
+										</div>
+									</div>
+									<div class="resource-progress">
+										<div class="progress">
+											<div class="progress-bar bg-success" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+							<!-- Enhanced Video Card -->
+							<div class="post action-card col-lg-4 col-md-6 col-sm-12 col-xs-12 mb-4 videos" data-category="videos">
+								<div class="resource-card">
+									<div class="resource-ribbon video">Featured</div>
+									<div class="resource-preview">
+										<div class="video-bx">                    
+											<div style="position:relative;padding-top:56.25%; direction: ltr;">
+												<iframe src="https://iframe.mediadelivery.net/embed/384833/c7f7fb23-5ae3-42bb-94dc-4d2932002108?autoplay=true&loop=false&muted=false&preload=true&responsive=true" loading="lazy" style="border:0;position:absolute;top:0;height:100%;width:100%;" allow="accelerometer;gyroscope;autoplay;encrypted-media;picture-in-picture;" allowfullscreen="true"></iframe>
+											</div>    
+										</div>                                
+									</div>
+									<div class="resource-content">
+										<div class="resource-meta">
+											<span class="resource-type video"><i class="fa fa-video"></i> Video Lesson</span>
+											<span class="resource-date">Updated Feb 15, 2025</span>
+										</div>
+										<h3 class="resource-title">
+											<a href="blog-details.html">What Will Education Be Like In The Next 50 Years?</a>
+										</h3>
+										<div class="resource-details">
+											<div class="resource-stat">
+												<i class="fa fa-hourglass-start"></i>
+												<span>15 minutes</span>
+											</div>
+											<div class="resource-stat">
+												<i class="fa fa-eye"></i>
+												<span>5.2K views</span>
+											</div>
+											<div class="resource-stat">
+												<i class="fa fa-star"></i>
+												<span>points</span>
+											</div>
+										</div>
+										<div class="resource-progress">
+											<div class="progress">
+												<div class="progress-bar bg-success" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+			
+		
+						<!-- Enhanced Assignment Card -->
+						<div class="post action-card col-lg-4 col-md-6 col-sm-12 col-xs-12 mb-4 assignment" data-category="assignment">
+							<div class="resource-card">
+								<div class="resource-ribbon assignment">New</div>
+								<div class="resource-preview">
+									<img src="assets/images/blog/latest-blog/pic1.jpg" alt="Assignment 1" class="resource-thumbnail">
+									<div class="resource-overlay">
+										<div class="resource-status">
+											<span class="badge bg-warning text-dark">Deadline approaching</span>
+										</div>
+									</div>
+								</div>
+								<div class="resource-content">
+									<div class="resource-meta">
+										<span class="resource-type assignment"><i class="fa fa-tasks"></i> Assignment</span>
+										<span class="resource-date">Due: Mar 15, 2025</span>
+									</div>
+									<h3 class="resource-title text-center" dir="rtl">
+										<a href="#">Assignment1</a>
+									</h3>
+									<div class="resource-details">
+										<div class="resource-stat">
+											<i  class="fa fa-hourglass-start"></i>
+											<span>2 days left</span>
+										</div>
+										<div class="resource-stat">
+											<i class="fa fa-users"></i>
+											<span>42 submissions</span>
+										</div>
+										<div class="resource-stat">
+											<i class="fa fa-star"></i>
+											<span>10 points</span>
+										</div>
+									</div>
+									<div class="resource-attempts mt-3">            
+										<div class="progress mt-2">
+											<div class="progress-bar bg-info" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+										</div>
+									</div>
+									<div class="resource-actions">
+										<a href="assignment.html" class="btn-deeptech" dir="rtl">
+										  <div class="noise"></div>
+										  <span>
+											<i class="fa fa-edit"></i>
+											دخول ألواجب
+										  </span>
+										</a>
+									  </div>
+								</div>
+							</div>
+						</div>
+
+							<!-- Enhanced Assignment Card -->
+							<div class="post action-card col-lg-4 col-md-6 col-sm-12 col-xs-12 mb-4 assignment" data-category="assignment">
+								<div class="resource-card">
+									<div class="resource-ribbon assignment">New</div>
+									<div class="resource-preview">
+										<img src="assets/images/blog/latest-blog/pic1.jpg" alt="Assignment 1" class="resource-thumbnail">
+										<div class="resource-overlay">
+											<div class="resource-status">
+												<span class="badge bg-warning text-dark">Deadline approaching</span>
+											</div>
+										</div>
+									</div>
+									<div class="resource-content">
+										<div class="resource-meta">
+											<span class="resource-type assignment"><i class="fa fa-tasks"></i> Assignment</span>
+											<span class="resource-date">Due: Mar 15, 2025</span>
+										</div>
+										<h3 class="resource-title text-center" dir="rtl">
+											<a href="#">Assignment1</a>
+										</h3>
+										<div class="resource-details">
+											<div class="resource-stat">
+												<i  class="fa fa-hourglass-start"></i>
+												<span>2 days left</span>
+											</div>
+											<div class="resource-stat">
+												<i class="fa fa-users"></i>
+												<span>42 submissions</span>
+											</div>
+											<div class="resource-stat">
+												<i class="fa fa-star"></i>
+												<span>10 points</span>
+											</div>
+										</div>
+										<div class="resource-attempts mt-3">            
+											<div class="progress mt-2">
+												<div class="progress-bar bg-info" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+											</div>
+										</div>
+										<div class="resource-actions">
+											<a href="assignment.html" class="btn-deeptech" dir="rtl">
+											  <div class="noise"></div>
+											  <span>
+												<i class="fa fa-edit"></i>
+												دخول ألواجب
+											  </span>
+											</a>
+										  </div>
+									</div>
+								</div>
+							</div>
+		
+						<!-- Enhanced Quiz Card -->
+						<div class="post action-card col-lg-4 col-md-6 col-sm-12 col-xs-12 mb-4 quizes" data-category="quizes">
+							<div class="resource-card">
+								<div class="resource-ribbon quiz">Important</div>
+								<div class="resource-preview">
+									<img src="assets/images/blog/latest-blog/pic1.jpg" alt="Quiz 1" class="resource-thumbnail">
+									<div class="resource-overlay">
+										<div class="resource-status">
+											<span class="badge bg-primary">Not attempted</span>
+										</div>
+									</div>
+								</div>
+								<div class="resource-content">
+									<div class="resource-meta">
+										<span class="resource-type quiz"><i class="fa fa-question-circle"></i> Quiz</span>
+										<span class="resource-date">Open until: Apr 10, 2025</span>
+									</div>
+									<h3 class="resource-title text-center" dir="rtl">
+										<a href="#">Quiz 1</a>
+									</h3>
+									<div class="resource-details">
+										<div class="resource-stat">
+											<i  class="fa fa-hourglass-start"></i>
+											<span>30 minutes</span>
+										</div>
+										<div class="resource-stat">
+											<i class="fa fa-question"></i>
+											<span>15 questions</span>
+										</div>
+										<div class="resource-stat">
+											<i class="fa fa-star"></i>
+											<span>25 points</span>
+										</div>
+									</div>
+									<div class="resource-attempts mt-3">            
+										<div class="progress mt-2">
+											<div class="progress-bar bg-info" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+										</div>
+									</div>
+									<div class="resource-actions">
+										<a href="quiz.html" class="btn-deeptech" dir="rtl">
+										  <div class="noise"></div>
+										  <span>
+											<i class="fa fa-edit"></i>
+											دخول الامتحان
+										  </span>
+										</a>
+									  </div>
+								</div>
+							</div>
+						</div>
+
+							<!-- Enhanced Quiz Card -->
+							<div class="post action-card col-lg-4 col-md-6 col-sm-12 col-xs-12 mb-4 quizes" data-category="quizes">
+								<div class="resource-card">
+									<div class="resource-ribbon quiz">Important</div>
+									<div class="resource-preview">
+										<img src="assets/images/blog/latest-blog/pic1.jpg" alt="Quiz 1" class="resource-thumbnail">
+										<div class="resource-overlay">
+											<div class="resource-status">
+												<span class="badge bg-primary">Not attempted</span>
+											</div>
+										</div>
+									</div>
+									<div class="resource-content">
+										<div class="resource-meta">
+											<span class="resource-type quiz"><i class="fa fa-question-circle"></i> Quiz</span>
+											<span class="resource-date">Open until: Apr 10, 2025</span>
+										</div>
+										<h3 class="resource-title text-center" dir="rtl">
+											<a href="#">Quiz 1</a>
+										</h3>
+										<div class="resource-details">
+											<div class="resource-stat">
+												<i  class="fa fa-hourglass-start"></i>
+												<span>30 minutes</span>
+											</div>
+											<div class="resource-stat">
+												<i class="fa fa-question"></i>
+												<span>15 questions</span>
+											</div>
+											<div class="resource-stat">
+												<i class="fa fa-star"></i>
+												<span>25 points</span>
+											</div>
+										</div>
+										<div class="resource-attempts mt-3">            
+											<div class="progress mt-2">
+												<div class="progress-bar bg-info" role="progressbar" style="width: 0%;" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+											</div>
+										</div>
+										<div class="resource-actions">
+											<a href="assignment.html" class="btn-deeptech" dir="rtl">
+											  <div class="noise"></div>
+											  <span>
+												<i class="fa fa-edit"></i>
+												دخول الامتحان
+											  </span>
+											</a>
+										  </div>
+									</div>
+								</div>
+							</div>
+		
+					</div>
+		
+				</div>
+			</div>
+		</div>
+		<!-- Page Content Box END ==== -->
+    </div>
+    <!-- Page Content Box END ==== -->
+	<!-- Footer ==== -->
+    <footer>
+        <div class="footer-top">
+			<div class="pt-exebar">
+				<div class="container">
+					<div class="d-flex align-items-stretch">
+						<div class="pt-logo mr-auto">
+							<a href="index.html"><img src="assets/images/logo-white.png" alt=""/></a>
+						</div>
+						<div class="pt-social-link">
+							<ul class="list-inline m-a0">
+								<li><a href="#" class="btn-link"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#" class="btn-link"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#" class="btn-link"><i class="fa fa-linkedin"></i></a></li>
+								<li><a href="#" class="btn-link"><i class="fa fa-google-plus"></i></a></li>
+							</ul>
+						</div>
+						<div class="pt-btn-join">
+							<a href="#" class="btn ">Join Now</a>
+						</div>
+					</div>
+				</div>
+			</div>
+            <div class="container">
+                <div class="row">
+					<div class="col-lg-4 col-md-12 col-sm-12 footer-col-4">
+                        <div class="widget">
+                            <h5 class="footer-title">Sign Up For A Newsletter</h5>
+							<p class="text-capitalize m-b20">Weekly Breaking news analysis and cutting edge advices on job searching.</p>
+                            <div class="subscribe-form m-b20">
+								<form class="subscription-form" action="http://educhamp.themetrades.com/demo/assets/script/mailchamp.php" method="post">
+									<div class="ajax-message"></div>
+									<div class="input-group">
+										<input name="email" required="required"  class="form-control" placeholder="Your Email Address" type="email">
+										<span class="input-group-btn">
+											<button name="submit" value="Submit" type="submit" class="btn"><i class="fa fa-arrow-right"></i></button>
+										</span> 
+									</div>
+								</form>
+							</div>
+                        </div>
+                    </div>
+					<div class="col-12 col-lg-5 col-md-7 col-sm-12">
+						<div class="row">
+							<div class="col-4 col-lg-4 col-md-4 col-sm-4">
+								<div class="widget footer_widget">
+									<h5 class="footer-title">Company</h5>
+									<ul>
+										<li><a href="index.html">Home</a></li>
+										<li><a href="about-1.html">About</a></li>
+										<li><a href="faq-1.html">FAQs</a></li>
+										<li><a href="contact-1.html">Contact</a></li>
+									</ul>
+								</div>
+							</div>
+							<div class="col-4 col-lg-4 col-md-4 col-sm-4">
+								<div class="widget footer_widget">
+									<h5 class="footer-title">Get In Touch</h5>
+									<ul>
+										<li><a href="http://educhamp.themetrades.com/admin/index.html">Dashboard</a></li>
+										<li><a href="blog-classic-grid.html">Blog</a></li>
+										<li><a href="portfolio.html">Portfolio</a></li>
+										<li><a href="event.html">Event</a></li>
+									</ul>
+								</div>
+							</div>
+							<div class="col-4 col-lg-4 col-md-4 col-sm-4">
+								<div class="widget footer_widget">
+									<h5 class="footer-title">Courses</h5>
+									<ul>
+										<li><a href="courses.html">Courses</a></li>
+										<li><a href="courses-details.html">Details</a></li>
+										<li><a href="membership.html">Membership</a></li>
+										<li><a href="profile.html">Profile</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+                    </div>
+					<div class="col-12 col-lg-3 col-md-5 col-sm-12 footer-col-4">
+                        <div class="widget widget_gallery gallery-grid-4">
+                            <h5 class="footer-title">Our Gallery</h5>
+                            <ul class="magnific-image">
+								<li><a href="assets/images/gallery/pic1.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic1.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic2.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic2.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic3.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic3.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic4.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic4.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic5.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic5.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic6.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic6.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic7.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic7.jpg" alt=""></a></li>
+								<li><a href="assets/images/gallery/pic8.jpg" class="magnific-anchor"><img src="assets/images/gallery/pic8.jpg" alt=""></a></li>
+							</ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      
+    </footer>
+    <!-- Footer END ==== -->
+    <button class="back-to-top fa fa-chevron-up"></button>
+</div>
+<!-- External JavaScripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/vendors/bootstrap/js/popper.min.js"></script>
+<script src="assets/vendors/bootstrap/js/bootstrap.min.js"></script>
+<script src="assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
+<script src="assets/vendors/bootstrap-touchspin/jquery.bootstrap-touchspin.js"></script>
+<script src="assets/vendors/magnific-popup/magnific-popup.js"></script>
+<script src="assets/vendors/counter/waypoints-min.js"></script>
+<script src="assets/vendors/counter/counterup.min.js"></script>
+<script src="assets/vendors/imagesloaded/imagesloaded.js"></script>
+<script src="assets/vendors/masonry/masonry.js"></script>
+<script src="assets/vendors/masonry/filter.js"></script>
+<script src="assets/vendors/owl-carousel/owl.carousel.js"></script>
+<script src="assets/js/functions.js"></script>
+<script src="assets/js/contact.js"></script>
+<script src='assets/vendors/switcher/switcher.js'></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<!-- Include Isotope -->
+<script src="https://cdn.jsdelivr.net/npm/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"></script>
+
+<script>
+
+
+    // Initialize Isotope
+    var grid = new Isotope('#masonry', {
+        itemSelector: '.post',
+        layoutMode: 'fitRows',
+    });
+
+    // Filter items on button click
+    var filterButtons = document.querySelectorAll('.filter-btn');
+    var searchInput = document.querySelector('.search-input');
+
+    // Function to update filter counts
+    function updateFilterCounts() {
+        filterButtons.forEach(button => {
+            var filterValue = button.getAttribute('data-filter');
+            var filteredItems = grid.filteredItems.filter(item => item.element.matches(filterValue));
+            button.querySelector('.filter-count').textContent = filteredItems.length;
+        });
+    }
+
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            var filterValue = this.getAttribute('data-filter');
+            grid.arrange({ filter: filterValue });
+
+            // Update active state for filter buttons
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            this.classList.add('active');
+
+            // Update the filter counts
+            updateFilterCounts();
+        });
+    });
+
+
+
+	
+    // Search functionality
+    var searchInput = document.querySelector('.search-input');
+
+    searchInput.addEventListener('input', function() {
+        var searchText = searchInput.value.toLowerCase();
+
+        // Filter grid items based on card content (title, description, etc.)
+        grid.arrange({
+            filter: function(itemElem) {
+                // Get the text content from relevant fields in each card
+                var title = itemElem.querySelector('.resource-title') ? itemElem.querySelector('.resource-title').textContent.toLowerCase() : '';
+                var description = itemElem.querySelector('.resource-meta') ? itemElem.querySelector('.resource-meta').textContent.toLowerCase() : '';
+                var content = title + " " + description; // Combine title and description
+
+                // Check if the content includes the search text
+                return content.includes(searchText);
+            }
+        });
+
+        // Update the filter counts after search
+        updateFilterCounts();
+    });
+
+    // Initial count update
+    updateFilterCounts();
+</script>
+</body>
+
+</html>

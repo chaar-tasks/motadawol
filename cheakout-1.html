@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- META tags from template -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="keywords" content="" />
+    <meta name="author" content="" />
+    <meta name="robots" content="" />
+    
+    <!-- DESCRIPTION -->
+    <meta name="description" content="EduChamp : Education HTML Template" />
+    
+    <!-- OG -->
+    <meta property="og:title" content="EduChamp : Education HTML Template" />
+    <meta property="og:description" content="EduChamp : Education HTML Template" />
+    <meta property="og:image" content="" />
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- PAGE TITLE HERE -->
+    <title>EduChamp : Checkout</title>
+    
+    <!-- MOBILE SPECIFIC -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- Required CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/assets.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/typography.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/shortcodes/shortcodes.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link class="skin" rel="stylesheet" type="text/css" href="assets/css/color/color-1.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        .payment-option {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .payment-header {
+            padding: 15px 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .payment-header:hover {
+            background-color: #f8f9fa;
+        }
+        
+        .payment-content {
+            padding: 20px;
+            border-top: 1px solid #e0e0e0;
+            display: none;
+        }
+        
+        .payment-option.active {
+            border-color:#f7b205;
+        }
+        
+        .payment-option.active .payment-header {
+            background-color: #f8f4ff;
+        }
+        
+        .payment-option.active .payment-content {
+            display: block;
+        }
+        
+        .payment-icon {
+            font-size: 24px;
+            color:#f7b205;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            padding: 10px 15px;
+        }
+        
+        .btn.button-md {
+            padding: 12px 30px;
+            background-color:#f7b205;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn.button-md:hover {
+            background-color: #3a1249;
+        }
+        
+        .payment-title {
+            font-size: 16px;
+            margin: 0;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body id="bg">
+<div class="page-wraper">
+      <!-- Header Top ==== -->
+      <header class="header rs-nav">
+		<div class="top-bar">
+			<div class="container">
+				<div class="row d-flex justify-content-between">
+					<div class="topbar-right">
+						<ul>
+							<li><a href="index.html">Arabic</a></li>
+							<li><a href="home.html">English</a></li>
+						</ul>						
+					</div>
+					<div class="topbar-left">
+						<ul>
+							<li><a href="login.html">Login</a></li>
+							<li><a href="register.html">Register</a></li>
+						</ul>						
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="sticky-header navbar-expand-lg">
+            <div class="menu-bar clearfix">
+                <div class="container clearfix">
+					<!-- Header Logo ==== -->
+					<div class="menu-logo">
+						<a href="home.html"><img src="assets/images/logo.png" alt=""></a>
+					</div>
+					<!-- Mobile Nav Button ==== -->
+                    <button class="navbar-toggler collapsed menuicon justify-content-end" type="button" data-toggle="collapse" data-target="#menuDropdown" aria-controls="menuDropdown" aria-expanded="false" aria-label="Toggle navigation">
+						<span></span>
+						<span></span>
+						<span></span>
+					</button>
+					<!-- Author Nav ==== -->
+                    <div class="secondary-menu">
+                        <div class="secondary-inner">
+                            <ul>
+								<li><a href="cart.html" class="btn-link" style="font-size: 19px;"><i class="fa fa-shopping-cart"></i></a></li>
+								
+							</ul>
+						</div>
+                    </div>
+				
+					<!-- Navigation Menu ==== -->
+					<div class="menu-links navbar-collapse collapse justify-content-start" id="menuDropdown">
+						<div class="menu-logo">
+							<a href="home.html"><img src="assets/images/logo.png" alt=""></a>
+						</div>
+						<ul class="nav navbar-nav">    
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About Us</a></li>
+							<li class="add-mega-menu"><a href="courses.html">Courses</a></li>
+							<li><a href="faq.html">Contact Us</a></li>
+							<li><a href="profile.html">Profile</a></li>
+							<li><a href="event.html">events</a></li>
+							<li><a href="video.html">video</a></li>
+							<li><a href="live.html">live</a></li>
+							<li><a href="articales.html">articales</a></li>
+							<li><a href="quiz.html">Quiz</a></li>
+							<li><a href="assignment.html">Assignment</a></li>
+						</ul>
+						<div class="nav-social-link">
+							<a href=""><i class="fa fa-facebook"></i></a>
+							<a href=""><i class="fa fa-youtube"></i></a>
+							<a href=""><i class="fa fa-whatsapp"></i></a>
+							<a href=""><i class="fa fa-instagram"></i></a>
+
+						</div>
+					</div>
+					<!-- Navigation Menu END ==== -->
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- header END ==== -->
+    <!-- Content -->
+    <div class="page-content bg-white">
+        <!-- inner page banner -->
+        <div class="page-banner ovbl-dark" style="background-image:url(assets/images/banner/banner1.jpg);">
+            <div class="container">
+                <div class="page-banner-entry">
+                    <h1 class="text-white"  data-aos="fade-down" data-aos-duration="1000">Checkout</h1>
+                </div>
+            </div>
+        </div>
+        <!-- Breadcrumb row -->
+        <div class="breadcrumb-row">
+            <div class="container">
+                <ul class="list-inline">
+                    <li><a href="#">Home</a></li>
+                    <li>Checkout</li>
+                </ul>
+            </div>
+        </div>
+        <!-- Breadcrumb row END -->
+        
+        <!-- Checkout content -->
+        <div class="content-block">
+            <div class="section-area section-sp1">
+                <div class="container">
+                    <div class="row">
+                        <!-- Left part start -->
+                        <div class="col-lg-8 col-md-12" id="log-acc1">
+                            <div class="heading-bx left mb-4">
+                                <h2 class="title-head" id="hh">Payment <span>Details</span></h2>
+                            </div>                    
+                            <!-- Payment Methods with Radio -->
+                            <div class="payment-methods" id="paymentMethods">               
+                                <!-- Vodafone Cash -->
+                                <div class="payment-option"  data-aos="fade-down" data-aos-duration="1000">
+                                    <div class="payment-header">
+                                        <input type="radio" name="payment_method" id="vodafone_radio">
+                                        <i class="fa fa-mobile payment-icon"></i>
+                                        <label for="vodafone_radio" class="payment-title">Vodafone Cash</label>
+                                    </div>
+                                    <div class="payment-content">
+                                        <form class="contact-bx dzForm" action="">
+                                            <div class="dzFormMsg"></div>
+                                            <div class="heading-bx left mb-4">
+                                                <h5 class="title-head" id="hh">Send money to: 01090959103</h5>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-6">
+                                                    <div class="form-group">
+                                                        <label>Phone number of wallet</label>
+                                                        <input name="dzName" type="text" required class="form-control">
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6">
+                                                    <div class="form-group">
+                                                        <label>Payment photo</label>
+                                                        <input name="file" type="file" class="form-control" required>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-12">
+                                                    <div class="form-group">
+                                                        <div class="g-recaptcha" data-sitekey="6LefsVUUAAAAADBPsLZzsNnETChealv6PYGzv3ZN"></div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-12">
+                                                    <button name="submit" type="submit" class="btn button-md">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                
+                                <!-- Credit Card -->
+                                <div class="payment-option"  data-aos="fade-down" data-aos-duration="1000">
+                                    <div class="payment-header">
+                                        <input type="radio" name="payment_method" id="credit_radio">
+                                        <i class="fa fa-credit-card payment-icon"></i>
+                                        <label for="credit_radio" class="payment-title">Credit Card</label>
+                                    </div>
+                                    <div class="payment-content">
+                                        <div class="text-center">
+                                            <p class="mb-4">You will be redirected to complete your payment.</p>
+                                            <button class="btn button-md">Pay with Credit Card</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                
+                                <!-- USDT -->
+                                <div class="payment-option"  data-aos="fade-down" data-aos-duration="500">
+                                    <div class="payment-header">
+                                        <input type="radio" name="payment_method" id="usdt_radio">
+                                        <i class="fab fa-bitcoin payment-icon"></i>
+                                        <label for="usdt_radio" class="payment-title">USDT</label>
+                                    </div>
+                                    <div class="payment-content">
+                                        <form class="contact-bx dzForm" action="">
+                                            <div class="dzFormMsg"></div>
+                                            <div class="mb-4">
+                                                <label>Send money to this Wallet Address</label>
+                                                <input type="text" class="form-control" value="0x1234...5678" readonly>
+                                            </div>
+    
+                                            <div class="mb-4">
+                                                <label>TRC20 Network</label>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-lg-6">
+                                                    <div class="form-group">
+                                                        <label>wallet address id</label>
+                                                        <input name="dzName" type="text" required class="form-control">
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6">
+                                                    <div class="form-group">
+                                                        <label>Payment photo</label>
+                                                        <input name="file" type="file" class="form-control" required>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-12">
+                                                    <div class="form-group">
+                                                        <div class="g-recaptcha" data-sitekey="6LefsVUUAAAAADBPsLZzsNnETChealv6PYGzv3ZN"></div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-12">
+                                                    <button name="submit" type="submit" class="btn button-md">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+               <!-- Right part start -->
+               <div class="col-lg-4 col-md-12">
+                <div class="heading-bx left">
+                    <h2 class="title-head" id="hh">Order <span>Summary</span></h2>
+                </div>
+                <div class="widget recent-posts-entry">
+                    <div class="widget-post-bx">
+                        <div class="widget-post clearfix">
+                            <div class="ttr-post-info">
+                                <div class="ttr-post-header">
+                                    <h6 class="post-title">Course Total</h6>
+                                    <ul class="post-meta">
+                                        <li class="price">$348.00</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Coupon Section -->
+                        <div class="widget-post clearfix">
+                            <div class="ttr-post-info">
+                                <div class="ttr-post-header">
+                                    <h6 class="post-title">Have a Coupon?</h6>
+                                    <div class="coupon-input-group" style="margin: 10px 0;">
+                                        <div class="input-group">
+                                            <input type="text" class="form-control" id="couponCode" placeholder="Enter coupon code">
+                                            <div class="input-group-append">
+                                                <button class="btn" onclick="applyCoupon()" style="background-color:#f7b205; color: white;">Apply</button>
+                                            </div>
+                                        </div>
+                                        <div id="couponMessage" style="font-size: 12px; margin-top: 5px;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+            
+                        <div class="widget-post clearfix">
+                            <div class="ttr-post-info">
+                                <div class="ttr-post-header">
+                                    <h6 class="post-title">Discount</h6>
+                                    <ul class="post-meta">
+                                        <li class="price" id="discountAmount">-$54.80</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="widget-post clearfix" style="border-top: 2px solid #eee; padding-top: 15px;">
+                            <div class="ttr-post-info">
+                                <div class="ttr-post-header">
+                                    <h6 class="post-title"><strong>Total Amount</strong></h6>
+                                    <ul class="post-meta">
+                                        <li class="price"><strong id="totalAmount">$293.20</strong></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Content END-->
+</div>
+
+<!-- Required JavaScript -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const paymentOptions = document.querySelectorAll('.payment-option');
+        
+        paymentOptions.forEach(option => {
+            const radio = option.querySelector('input[type="radio"]');
+            const header = option.querySelector('.payment-header');
+            
+            header.addEventListener('click', () => {
+                // Unselect all other options
+                paymentOptions.forEach(opt => {
+                    opt.classList.remove('active');
+                    opt.querySelector('input[type="radio"]').checked = false;
+                });
+                
+                // Select clicked option
+                option.classList.add('active');
+                radio.checked = true;
+            });
+        });
+    });
+    </script>
+    <script>
+        AOS.init({
+          duration: 1000, // Animation duration
+          easing: 'ease-in-out', // Easing function
+          once: true // Whether animation should happen only once
+        });
+      </script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <!-- META ============================================= -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="keywords" content="" />
+    <meta name="author" content="" />
+    <meta name="robots" content="" />
+    
+    <!-- DESCRIPTION -->
+    <meta name="description" content="EduChamp : Education HTML Template" />
+    
+    <!-- OG -->
+    <meta property="og:title" content="EduChamp : Education HTML Template" />
+    <meta property="og:description" content="EduChamp : Education HTML Template" />
+    <meta property="og:image" content="" />
+    <meta name="format-detection" content="telephone=no">
+    
+    <!-- FAVICONS ICON ============================================= -->
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+    
+    <!-- PAGE TITLE HERE ============================================= -->
+    <title>شهادة إتمام الدورة التدريبية</title>
+    
+    <!-- MOBILE SPECIFIC ============================================= -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- All PLUGINS CSS ============================================= -->
+    <link rel="stylesheet" type="text/css" href="assets/css/assets.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/typography.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/shortcodes/shortcodes.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link class="skin" rel="stylesheet" type="text/css" href="assets/css/color/color-1.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- Add Arabic font -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            direction: rtl;
+        }
+        
+        .certificate-page {
+            background: #f8f9fa;
+            min-height: 100vh;
+            padding: 50px 0;
+        }
+        
+        .certificate-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .certificate-border {
+            border: 2px solid #c4a165;
+            padding: 40px;
+            position: relative;
+            background: url('assets/images/certificate-bg.png') no-repeat center center;
+            background-size: cover;
+        }
+        
+        .certificate-header {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.05;
+            width: 80%;
+            z-index: 0;
+        }
+        
+        .certificate-title {
+            font-size: 48px;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            position: relative;
+            letter-spacing: 0;
+            font-weight: 700;
+        }
+        
+        .certificate-subtitle {
+            font-size: 24px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        
+        .recipient-name {
+            font-size: 36px;
+            color: #2c3e50;
+            margin: 30px 0;
+            border-bottom: 2px solid #c4a165;
+            display: inline-block;
+            padding: 0 40px 10px;
+            font-weight: 600;
+        }
+        
+        .certificate-text {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #444;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .certificate-details {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        
+        .detail-item {
+            text-align: center;
+            flex: 1;
+            min-width: 200px;
+            margin: 20px;
+        }
+        
+        .detail-label {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .detail-value {
+            font-size: 18px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        .certificate-footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid #eee;
+        }
+        
+        .signature-block {
+            text-align: center;
+            flex: 1;
+            margin: 0 20px;
+        }
+        
+        .signature-line {
+            width: 200px;
+            height: 2px;
+            background: #2c3e50;
+            margin: 10px auto;
+        }
+        
+        .signature-name {
+            font-size: 16px;
+            color: #2c3e50;
+            margin-top: 10px;
+        }
+        
+        .signature-title {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .certificate-actions {
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .action-button {
+            background: #2c3e50;
+            color: #fff;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            margin: 0 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 16px;
+        }
+        
+        .action-button:hover {
+            background: #1a252f;
+            transform: translateY(-2px);
+        }
+        
+        .verification-code {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            font-size: 12px;
+            color: #666;
+            direction: ltr;
+        }
+        
+        @media print {
+            .certificate-actions, .page-banner, .breadcrumb-row {
+                display: none;
+            }
+            .certificate-wrapper {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+
+<body id="bg">
+<div class="page-wraper">
+    <!-- Header START -->
+    <header class="header rs-nav">
+        <div class="top-bar">
+            <div class="container">
+                <div class="row d-flex justify-content-between">
+                    <div class="topbar-right">
+                        <ul>
+                            <li><a href="certificate.html">English</a></li>
+                            <li><a href="ar-certificate.html">عربي</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header END -->
+    
+    <!-- Content -->
+    <div class="page-content bg-white">
+        <!-- inner page banner -->
+        <div class="page-banner ovbl-dark" style="background-image:url(assets/images/banner/banner1.jpg);">
+            <div class="container">
+                <div class="page-banner-entry">
+                    <h1 class="text-white"> شهادة اتمام الدورة التدريبية</h1>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Certificate area START -->
+        <div class="certificate-page">
+            <div class="container">
+                <div class="certificate-wrapper">
+                    <img class="watermark" src="assets/images/logo-watermark.png" alt="">
+                    <div class="certificate-border">
+                        <div class="certificate-header">
+                            <img src="assets/images/logo.png" alt="شعار المؤسسة" style="width: 150px;">
+                            <h1 class="certificate-title">شهادة إتمام الدورة التدريبية</h1>
+                            <div class="certificate-subtitle">نشهد أن</div>
+                        </div>
+                        
+                        <div class="recipient-name">[[اسم الطالب]]</div>
+                        
+                        <div class="certificate-text">
+                            قد أتم بنجاح جميع متطلبات الدورة التدريبية
+                            <br>
+                            <strong>[[اسم الدورة]]</strong>
+                            <br>
+                            بتفوق والتزام
+                        </div>
+                        
+                        <div class="certificate-details">
+                            <div class="detail-item">
+                                <div class="detail-label">مدة الدورة</div>
+                                <div class="detail-value">[[عدد الساعات]] ساعة</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">تاريخ الإتمام</div>
+                                <div class="detail-value">[[تاريخ الإتمام]]</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">رقم الشهادة</div>
+                                <div class="detail-value">[[رقم الشهادة]]</div>
+                            </div>
+                        </div>
+                        
+                        <div class="certificate-footer">
+                            <div class="signature-block">
+                                <img src="assets/images/signature1.png" alt="توقيع المدرب">
+                                <div class="signature-line"></div>
+                                <div class="signature-name">[[اسم المدرب]]</div>
+                                <div class="signature-title">مدرب الدورة</div>
+                            </div>
+                            
+                            <div class="signature-block">
+                                <img src="assets/images/signature2.png" alt="توقيع المدير">
+                                <div class="signature-line"></div>
+                                <div class="signature-name">[[اسم المدير]]</div>
+                                <div class="signature-title">مدير البرنامج</div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                    <div class="certificate-actions">
+                        <button class="action-button" onclick="downloadCertificate()">
+                            <i class="fa fa-download"></i> تحميل PDF
+                        </button>
+                        <button class="action-button" onclick="shareCertificate()">
+                            <i class="fa fa-share-alt"></i> مشاركة
+                        </button>
+                        <button class="action-button" onclick="verifyCertificate()">
+                            <i class="fa fa-check-circle"></i> تحقق
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Certificate area END -->
+    </div>
+    
+    <!-- Footer START -->
+    <footer>
+        <!-- Your existing footer code -->
+    </footer>
+    <!-- Footer END -->
+    
+    <button class="back-to-top fa fa-chevron-up"></button>
+</div>
+
+<!-- External JavaScripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/vendors/bootstrap/js/popper.min.js"></script>
+<script src="assets/vendors/bootstrap/js/bootstrap.min.js"></script>
+<script src="assets/vendors/bootstrap-select/bootstrap-select.min.js"></script>
+<script src="assets/vendors/bootstrap-touchspin/jquery.bootstrap-touchspin.js"></script>
+<script src="assets/vendors/magnific-popup/magnific-popup.js"></script>
+<script src="assets/vendors/counter/waypoints-min.js"></script>
+<script src="assets/vendors/counter/counterup.min.js"></script>
+<script src="assets/vendors/imagesloaded/imagesloaded.js"></script>
+<script src="assets/vendors/masonry/masonry.js"></script>
+<script src="assets/vendors/masonry/filter.js"></script>
+<script src="assets/vendors/owl-carousel/owl.carousel.js"></script>
+<script src="assets/js/functions.js"></script>
+<script src="assets/js/contact.js"></script>
+
+<script>
+function downloadCertificate() {
+    window.print();
+}
+
+function shareCertificate() {
+    if (navigator.share) {
+        navigator.share({
+            title: 'شهادة إتمام الدورة',
+            text: 'شاهد شهادة إتمام الدورة الخاصة بي!',
+            url: window.location.href,
+        });
+    } else {
+        alert('المشاركة غير متاحة في هذا المتصفح');
+    }
+}
+
+function verifyCertificate() {
+    const verificationCode = document.querySelector('.verification-code').textContent;
+    alert(`جاري التحقق من الشهادة: ${verificationCode}`);
+}
+</script>
+
+</body>
+</html>
